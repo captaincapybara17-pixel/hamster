@@ -1,0 +1,34 @@
+// This class represents the blueprint
+class Car {
+
+    // Fields (variables) define the data of the class
+    String color;
+    int speed;
+
+    // Method defines behavior
+    void accelerate() {
+        speed += 10;
+        System.out.println(color + " car is now going " + speed + " mph.");
+    }
+}
+
+// Main class to run the program
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Creating first object from Car class
+        Car car1 = new Car();
+        car1.color = "Red";
+        car1.speed = 0;
+
+        // Creating second object from Car class
+        Car car2 = new Car();
+        car2.color = "Blue";
+        car2.speed = 20;
+
+        // Calling method on each object
+        car1.accelerate();
+        car2.accelerate();
+    }
+}
